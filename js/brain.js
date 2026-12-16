@@ -183,7 +183,7 @@ function renderEndingUI() {
     const links = [
         { name: 'YouTube', url: 'https://www.youtube.com/@Пуська-килла?sub_confirmation=1', icon: 'images/youtube.webp' },
         { name: 'Telegram', url: 'https://t.me/CAZOROK_BATAKY', icon: 'images/telegram.webp' },
-        { name: 'TikTok', url: 'https://www.tiktok.com/@killa_chan67', icon: 'images/tiktok.webp' }
+        { name: 'TikTok', url: 'https://www.tiktok.com/@killa_chan228', icon: 'images/tiktok.webp' }
     ];
 
     links.forEach(link => {
