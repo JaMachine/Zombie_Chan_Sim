@@ -25,6 +25,7 @@ const ui = {
     speaker: document.getElementById('speaker-name'),
     text: document.getElementById('story-text'),
     image: document.getElementById('scene-image'),
+    scroll: document.getElementById('scroll-area'),
     choices: document.getElementById('choices-container'),
     audio: document.getElementById('voice-player'),
     bgm: document.getElementById('bgm-player'),
@@ -408,6 +409,9 @@ function renderScene(sceneId) {
     renderSpeaker(scene.speaker);
     renderImage(scene.image);
     playVoice(scene.audio);
+
+    // Новый кадр — прокрутка нижнего блока снова с самого верха
+    if (ui.scroll) ui.scroll.scrollTop = 0;
 
     // Очистка контейнера кнопок
     ui.choices.classList.remove('is-leaving');

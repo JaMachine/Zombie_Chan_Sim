@@ -40,12 +40,15 @@
             <img id="scene-image" class="hidden" alt="Кадр">
         </div>
 
-        <div class="text-wrapper">
-            <div id="speaker-name" class="speaker-tag hidden"></div>
-            <div id="story-text">Гружусь...</div>
-        </div>
+        <!-- Всё, что ниже линии, прокручивается; картинка и линия стоят на месте -->
+        <div id="scroll-area" class="scroll-area">
+            <div class="text-wrapper">
+                <div id="speaker-name" class="speaker-tag hidden"></div>
+                <div id="story-text">Гружусь...</div>
+            </div>
 
-        <div id="choices-container"></div>
+            <div id="choices-container"></div>
+        </div>
     </div>
 
     <audio id="bgm-player" src="audio/bgm.mp3" loop preload="auto"></audio>

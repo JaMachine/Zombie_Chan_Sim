@@ -23,17 +23,20 @@ html {
 .game-container {
     width: 100%;
     max-width: 480px;
-    min-height: 100dvh;
-    padding: 16px;
+    height: 100vh;                    /* запасной вариант для старых браузеров */
+    height: 100dvh;                   /* ровно на экран: страница сама не скролится */
+    padding: 16px 16px 0;             /* снизу отступа нет — баблы вылетают из-за нижней кромки экрана */
     display: flex;
     flex-direction: column;
     align-items: center;
-    overflow: hidden; /* баблы вылетают из-за нижней кромки, не вызывая прокрутку страницы */
+    overflow: hidden;
 }
 
 .image-wrapper {
     width: 100%;
     height: 39vh;
+    height: 39dvh;
+    flex-shrink: 0;                   /* картинка и линия под ней не сжимаются и не уезжают */
     display: flex;
     justify-content: center;
     align-items: flex-end;
@@ -47,6 +50,26 @@ html {
     object-fit: contain;
     border-radius: 12px 12px 0 0;     /* Скругление углов только сверху */
     display: block;                   /* Убирает скрытый микро-пробел под картинкой */
+}
+
+/* Прокручиваемая область под линией: текст + кнопки.
+   Растягивается на всё оставшееся место и скролится, если содержимое не влезает.
+   Ширина на 32px больше контейнера (паддинги компенсированы), чтобы анимации
+   плашки и баблов обрезались по краю экрана, как раньше. */
+.scroll-area {
+    flex: 1 1 0;
+    min-height: 0;                    /* без этого flex-элемент не сжимается и скролл не появляется */
+    width: calc(100% + 32px);
+    padding: 0 16px;
+    overflow-x: hidden;
+    overflow-y: auto;
+    overscroll-behavior: contain;     /* прокрутка не «протекает» на страницу */
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;            /* полосу прячем: иначе она мигает при вылете баблов */
+}
+
+.scroll-area::-webkit-scrollbar {
+    display: none;
 }
 
 /* Контейнер текста и плашки */
