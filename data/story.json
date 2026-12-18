@@ -183,6 +183,7 @@
   },
   "fail_009": {
     "speaker": "Голоса в голове",
+    "effect": "blood",
     "text": "За отказ вступить в секту ты был казнён",
     "image": "larp_finish",
     "audio": "audio/hahaha.opus",
@@ -190,6 +191,7 @@
   },
   "fail_010": {
     "speaker": "Девушка",
+    "effect": "stink",
     "text": "Ты воняешь",
     "image": "fail_000",
     "audio": "audio/voniaesh.opus",
@@ -204,6 +206,7 @@
   },
     "fail_012": {
     "speaker": "Девушка",
+    "effect": "stink",
     "text": "Ты воняешь. Помойся",
     "image": "fail_000",
     "audio": "audio/voniaesh.opus",
@@ -211,6 +214,7 @@
   },
     "fail_013": {
     "speaker": "Голоса в голове",
+    "effect": "stink",
     "text": "Девушку стошнило от тебя",
     "image": "fail_000",
     "audio": "audio/dvach.opus",
@@ -246,6 +250,7 @@
   },
          "fail_018": {
     "speaker": "Голоса в голове",
+    "effect": "stink",
     "text": "Девушку от тебя стошнило",
     "image": "go",
     "audio": "audio/vorotit.opus",
@@ -253,6 +258,7 @@
   },
   "win_end": {
     "speaker": "Голоса в голове",
+    "effect": "confetti",
     "text": "ПОБЕДА: Ты прошли игру до конца и получил идеальный финал!",
     "image": "",
     "audio": "",
